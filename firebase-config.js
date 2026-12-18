@@ -3,13 +3,14 @@
 // Replace the six "PASTE_HERE" values with your own. Keep the word "export".
 // (These settings are not secret. Your security rules protect the data.)
 
-export const firebaseConfig = {
-  apiKey: "PASTE_HERE",
-  authDomain: "PASTE_HERE",
-  projectId: "PASTE_HERE",
-  storageBucket: "PASTE_HERE",
-  messagingSenderId: "PASTE_HERE",
-  appId: "PASTE_HERE"
+exportexport const firebaseConfig = {
+  apiKey: "AIzaSyBjBl-bZqJMBqMfguiN66BpgCyCJpY6QFw",
+  authDomain: "lost-and-found-503d2.firebaseapp.com",
+  projectId: "lost-and-found-503d2",
+  storageBucket: "lost-and-found-503d2.firebasestorage.app",
+  messagingSenderId: "1054779280997",
+  appId: "1:1054779280997:web:9a28a6b9691879266c408c",
+  measurementId: "G-8908JZRRTV"
 };
 
 // ===== STEP 6 (EXTRA): SWITCH ON AI PHOTO MATCHING =====
